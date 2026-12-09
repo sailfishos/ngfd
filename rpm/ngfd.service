@@ -2,6 +2,7 @@
 Description=Non-Graphic Feedback Daemon
 Requires=dbus.socket
 After=pre-user-session.target
+ConditionUser=!@system
 
 [Service]
 EnvironmentFile=-/etc/sysconfig/ngfd
